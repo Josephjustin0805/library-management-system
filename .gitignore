@@ -1,0 +1,27 @@
+# Ignore Python virtual environment
+venv/
+ENV/
+.env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore logs
+*.log
+
+# Ignore environment variables file
+*.env
+
+# Ignore build and distribution folders
+build/
+dist/
+*.egg-info/
